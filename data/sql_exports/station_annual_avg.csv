@@ -1,0 +1,36 @@
+station_name,annual_avg_pm25,valid_readings,coverage_percentage
+"Jahangirpuri, Delhi - DPCC",129.50,8372,95.57
+"Wazirpur, Delhi - DPCC",125.15,8604,98.22
+"Bawana, Delhi - DPCC",123.44,8560,97.72
+"Anand Vihar, Delhi - DPCC",121.88,8144,92.97
+"Rohini, Delhi - DPCC",115.93,8636,98.58
+"Mundka, Delhi - DPCC",115.49,8502,97.05
+"Vivek Vihar, Delhi - DPCC",114.71,8472,96.71
+"Ashok Vihar, Delhi - DPCC",113.29,8585,98.00
+"R K Puram, Delhi - DPCC",110.34,8358,95.41
+"Nehru Nagar, Delhi - DPCC",110.31,8642,98.65
+"Punjabi Bagh, Delhi - DPCC",109.94,8100,92.47
+"Narela, Delhi - DPCC",109.39,8686,99.16
+"Sirifort, Delhi - CPCB",103.45,8480,96.80
+"ITO, Delhi - CPCB",102.77,8272,94.43
+"Patparganj, Delhi - DPCC",102.03,8585,98.00
+"Dwarka-Sector 8, Delhi - DPCC",101.92,8602,98.20
+"Alipur, Delhi - DPCC",100.64,8499,97.02
+"Burari Crossing, Delhi - IITM",97.20,8140,92.92
+"Sonia Vihar, Delhi - DPCC",96.76,8411,96.02
+"Okhla Phase-2, Delhi - DPCC",95.85,8497,97.00
+"North Campus, DU, Delhi - IITM",94.75,8603,98.21
+"Dr. Karni Singh Shooting Range, Delhi - DPCC",92.79,8512,97.17
+"Major Dhyan Chand National Stadium, Delhi - DPCC",92.09,8436,96.30
+"Shadipur, Delhi - CPCB",91.84,8047,91.86
+"CRRI Mathura Road, Delhi - IITM",89.93,8565,97.77
+"Pusa, Delhi - DPCC",88.83,8491,96.93
+"Mandir Marg, Delhi - DPCC",87.96,8040,91.78
+"Jawaharlal Nehru Stadium, Delhi - DPCC",83.95,8425,96.18
+"Pusa, Delhi - IITM",83.91,8499,97.02
+"Najafgarh, Delhi - DPCC",79.28,8276,94.47
+"Aya Nagar, Delhi - IITM",77.30,8449,96.45
+"DTU, Delhi - CPCB",76.97,8348,95.30
+"IHBAS, Dilshad Garden, Delhi - CPCB",76.03,8090,92.35
+"Sri Aurobindo Marg, Delhi - DPCC",75.86,8351,95.33
+"NSIT Dwarka, Delhi - CPCB",73.72,8374,95.59

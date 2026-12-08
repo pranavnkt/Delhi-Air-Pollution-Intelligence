@@ -1,0 +1,421 @@
+station_name,month_number,month_name,avg_pm25
+"Alipur, Delhi - DPCC",1,January,166.65
+"Alipur, Delhi - DPCC",2,February,102.29
+"Alipur, Delhi - DPCC",3,March,80.88
+"Alipur, Delhi - DPCC",4,April,93.56
+"Alipur, Delhi - DPCC",5,May,82.31
+"Alipur, Delhi - DPCC",6,June,53.72
+"Alipur, Delhi - DPCC",7,July,24.61
+"Alipur, Delhi - DPCC",8,August,28.67
+"Alipur, Delhi - DPCC",9,September,37.63
+"Alipur, Delhi - DPCC",10,October,102.63
+"Alipur, Delhi - DPCC",11,November,230.42
+"Alipur, Delhi - DPCC",12,December,199.32
+"Anand Vihar, Delhi - DPCC",1,January,228.97
+"Anand Vihar, Delhi - DPCC",2,February,128.02
+"Anand Vihar, Delhi - DPCC",3,March,81.45
+"Anand Vihar, Delhi - DPCC",4,April,84.09
+"Anand Vihar, Delhi - DPCC",5,May,71.44
+"Anand Vihar, Delhi - DPCC",6,June,50.97
+"Anand Vihar, Delhi - DPCC",7,July,38.32
+"Anand Vihar, Delhi - DPCC",8,August,51.59
+"Anand Vihar, Delhi - DPCC",9,September,59.58
+"Anand Vihar, Delhi - DPCC",10,October,134.65
+"Anand Vihar, Delhi - DPCC",11,November,257.78
+"Anand Vihar, Delhi - DPCC",12,December,276.49
+"Ashok Vihar, Delhi - DPCC",1,January,194.46
+"Ashok Vihar, Delhi - DPCC",2,February,114.75
+"Ashok Vihar, Delhi - DPCC",3,March,80.96
+"Ashok Vihar, Delhi - DPCC",4,April,88.86
+"Ashok Vihar, Delhi - DPCC",5,May,72.88
+"Ashok Vihar, Delhi - DPCC",6,June,53.18
+"Ashok Vihar, Delhi - DPCC",7,July,34.78
+"Ashok Vihar, Delhi - DPCC",8,August,35.25
+"Ashok Vihar, Delhi - DPCC",9,September,37.92
+"Ashok Vihar, Delhi - DPCC",10,October,129.20
+"Ashok Vihar, Delhi - DPCC",11,November,254.85
+"Ashok Vihar, Delhi - DPCC",12,December,250.22
+"Aya Nagar, Delhi - IITM",1,January,110.32
+"Aya Nagar, Delhi - IITM",2,February,75.06
+"Aya Nagar, Delhi - IITM",3,March,56.24
+"Aya Nagar, Delhi - IITM",4,April,70.95
+"Aya Nagar, Delhi - IITM",5,May,70.16
+"Aya Nagar, Delhi - IITM",6,June,46.19
+"Aya Nagar, Delhi - IITM",7,July,22.33
+"Aya Nagar, Delhi - IITM",8,August,28.13
+"Aya Nagar, Delhi - IITM",9,September,28.36
+"Aya Nagar, Delhi - IITM",10,October,90.78
+"Aya Nagar, Delhi - IITM",11,November,171.87
+"Aya Nagar, Delhi - IITM",12,December,147.23
+"Bawana, Delhi - DPCC",1,January,199.47
+"Bawana, Delhi - DPCC",2,February,123.95
+"Bawana, Delhi - DPCC",3,March,104.43
+"Bawana, Delhi - DPCC",4,April,107.47
+"Bawana, Delhi - DPCC",5,May,79.29
+"Bawana, Delhi - DPCC",6,June,58.55
+"Bawana, Delhi - DPCC",7,July,32.88
+"Bawana, Delhi - DPCC",8,August,38.36
+"Bawana, Delhi - DPCC",9,September,48.78
+"Bawana, Delhi - DPCC",10,October,145.37
+"Bawana, Delhi - DPCC",11,November,291.96
+"Bawana, Delhi - DPCC",12,December,248.83
+"Burari Crossing, Delhi - IITM",1,January,151.24
+"Burari Crossing, Delhi - IITM",2,February,80.19
+"Burari Crossing, Delhi - IITM",3,March,68.39
+"Burari Crossing, Delhi - IITM",4,April,66.51
+"Burari Crossing, Delhi - IITM",5,May,64.34
+"Burari Crossing, Delhi - IITM",6,June,44.06
+"Burari Crossing, Delhi - IITM",7,July,28.14
+"Burari Crossing, Delhi - IITM",8,August,32.02
+"Burari Crossing, Delhi - IITM",9,September,29.46
+"Burari Crossing, Delhi - IITM",10,October,120.26
+"Burari Crossing, Delhi - IITM",11,November,246.13
+"Burari Crossing, Delhi - IITM",12,December,201.77
+"CRRI Mathura Road, Delhi - IITM",1,January,151.06
+"CRRI Mathura Road, Delhi - IITM",2,February,94.44
+"CRRI Mathura Road, Delhi - IITM",3,March,70.22
+"CRRI Mathura Road, Delhi - IITM",4,April,76.53
+"CRRI Mathura Road, Delhi - IITM",5,May,62.47
+"CRRI Mathura Road, Delhi - IITM",6,June,44.40
+"CRRI Mathura Road, Delhi - IITM",7,July,23.99
+"CRRI Mathura Road, Delhi - IITM",8,August,27.70
+"CRRI Mathura Road, Delhi - IITM",9,September,31.12
+"CRRI Mathura Road, Delhi - IITM",10,October,107.28
+"CRRI Mathura Road, Delhi - IITM",11,November,213.55
+"CRRI Mathura Road, Delhi - IITM",12,December,181.57
+"Dr. Karni Singh Shooting Range, Delhi - DPCC",1,January,164.64
+"Dr. Karni Singh Shooting Range, Delhi - DPCC",2,February,94.81
+"Dr. Karni Singh Shooting Range, Delhi - DPCC",3,March,62.72
+"Dr. Karni Singh Shooting Range, Delhi - DPCC",4,April,66.52
+"Dr. Karni Singh Shooting Range, Delhi - DPCC",5,May,57.18
+"Dr. Karni Singh Shooting Range, Delhi - DPCC",6,June,39.99
+"Dr. Karni Singh Shooting Range, Delhi - DPCC",7,July,22.27
+"Dr. Karni Singh Shooting Range, Delhi - DPCC",8,August,29.36
+"Dr. Karni Singh Shooting Range, Delhi - DPCC",9,September,31.75
+"Dr. Karni Singh Shooting Range, Delhi - DPCC",10,October,101.61
+"Dr. Karni Singh Shooting Range, Delhi - DPCC",11,November,213.20
+"Dr. Karni Singh Shooting Range, Delhi - DPCC",12,December,219.53
+"DTU, Delhi - CPCB",1,January,81.11
+"DTU, Delhi - CPCB",2,February,53.87
+"DTU, Delhi - CPCB",3,March,43.89
+"DTU, Delhi - CPCB",4,April,55.95
+"DTU, Delhi - CPCB",5,May,55.56
+"DTU, Delhi - CPCB",6,June,41.93
+"DTU, Delhi - CPCB",7,July,23.03
+"DTU, Delhi - CPCB",8,August,26.56
+"DTU, Delhi - CPCB",9,September,21.41
+"DTU, Delhi - CPCB",10,October,59.40
+"DTU, Delhi - CPCB",11,November,197.11
+"DTU, Delhi - CPCB",12,December,248.23
+"Dwarka-Sector 8, Delhi - DPCC",1,January,177.36
+"Dwarka-Sector 8, Delhi - DPCC",2,February,111.79
+"Dwarka-Sector 8, Delhi - DPCC",3,March,80.17
+"Dwarka-Sector 8, Delhi - DPCC",4,April,80.54
+"Dwarka-Sector 8, Delhi - DPCC",5,May,69.62
+"Dwarka-Sector 8, Delhi - DPCC",6,June,50.15
+"Dwarka-Sector 8, Delhi - DPCC",7,July,31.75
+"Dwarka-Sector 8, Delhi - DPCC",8,August,32.42
+"Dwarka-Sector 8, Delhi - DPCC",9,September,31.93
+"Dwarka-Sector 8, Delhi - DPCC",10,October,111.18
+"Dwarka-Sector 8, Delhi - DPCC",11,November,217.54
+"Dwarka-Sector 8, Delhi - DPCC",12,December,223.03
+"IHBAS, Dilshad Garden, Delhi - CPCB",1,January,90.32
+"IHBAS, Dilshad Garden, Delhi - CPCB",2,February,78.28
+"IHBAS, Dilshad Garden, Delhi - CPCB",3,March,60.19
+"IHBAS, Dilshad Garden, Delhi - CPCB",4,April,74.22
+"IHBAS, Dilshad Garden, Delhi - CPCB",5,May,67.79
+"IHBAS, Dilshad Garden, Delhi - CPCB",6,June,46.28
+"IHBAS, Dilshad Garden, Delhi - CPCB",7,July,26.31
+"IHBAS, Dilshad Garden, Delhi - CPCB",8,August,25.31
+"IHBAS, Dilshad Garden, Delhi - CPCB",9,September,37.21
+"IHBAS, Dilshad Garden, Delhi - CPCB",10,October,114.88
+"IHBAS, Dilshad Garden, Delhi - CPCB",11,November,108.33
+"IHBAS, Dilshad Garden, Delhi - CPCB",12,December,176.45
+"ITO, Delhi - CPCB",1,January,152.68
+"ITO, Delhi - CPCB",2,February,104.64
+"ITO, Delhi - CPCB",3,March,68.10
+"ITO, Delhi - CPCB",4,April,75.65
+"ITO, Delhi - CPCB",5,May,64.67
+"ITO, Delhi - CPCB",6,June,52.13
+"ITO, Delhi - CPCB",7,July,37.31
+"ITO, Delhi - CPCB",8,August,35.32
+"ITO, Delhi - CPCB",9,September,34.20
+"ITO, Delhi - CPCB",10,October,111.35
+"ITO, Delhi - CPCB",11,November,235.52
+"ITO, Delhi - CPCB",12,December,229.84
+"Jahangirpuri, Delhi - DPCC",1,January,214.59
+"Jahangirpuri, Delhi - DPCC",2,February,117.79
+"Jahangirpuri, Delhi - DPCC",3,March,92.96
+"Jahangirpuri, Delhi - DPCC",4,April,97.13
+"Jahangirpuri, Delhi - DPCC",5,May,97.41
+"Jahangirpuri, Delhi - DPCC",6,June,57.76
+"Jahangirpuri, Delhi - DPCC",7,July,34.48
+"Jahangirpuri, Delhi - DPCC",8,August,58.94
+"Jahangirpuri, Delhi - DPCC",9,September,87.92
+"Jahangirpuri, Delhi - DPCC",10,October,146.07
+"Jahangirpuri, Delhi - DPCC",11,November,278.10
+"Jahangirpuri, Delhi - DPCC",12,December,267.25
+"Jawaharlal Nehru Stadium, Delhi - DPCC",1,January,150.76
+"Jawaharlal Nehru Stadium, Delhi - DPCC",2,February,79.50
+"Jawaharlal Nehru Stadium, Delhi - DPCC",3,March,48.62
+"Jawaharlal Nehru Stadium, Delhi - DPCC",4,April,49.37
+"Jawaharlal Nehru Stadium, Delhi - DPCC",5,May,44.92
+"Jawaharlal Nehru Stadium, Delhi - DPCC",6,June,30.72
+"Jawaharlal Nehru Stadium, Delhi - DPCC",7,July,17.20
+"Jawaharlal Nehru Stadium, Delhi - DPCC",8,August,22.45
+"Jawaharlal Nehru Stadium, Delhi - DPCC",9,September,27.18
+"Jawaharlal Nehru Stadium, Delhi - DPCC",10,October,101.37
+"Jawaharlal Nehru Stadium, Delhi - DPCC",11,November,207.41
+"Jawaharlal Nehru Stadium, Delhi - DPCC",12,December,209.41
+"Major Dhyan Chand National Stadium, Delhi - DPCC",1,January,179.75
+"Major Dhyan Chand National Stadium, Delhi - DPCC",2,February,102.01
+"Major Dhyan Chand National Stadium, Delhi - DPCC",3,March,67.40
+"Major Dhyan Chand National Stadium, Delhi - DPCC",4,April,69.85
+"Major Dhyan Chand National Stadium, Delhi - DPCC",5,May,66.61
+"Major Dhyan Chand National Stadium, Delhi - DPCC",6,June,42.01
+"Major Dhyan Chand National Stadium, Delhi - DPCC",7,July,24.54
+"Major Dhyan Chand National Stadium, Delhi - DPCC",8,August,34.85
+"Major Dhyan Chand National Stadium, Delhi - DPCC",9,September,33.98
+"Major Dhyan Chand National Stadium, Delhi - DPCC",10,October,102.38
+"Major Dhyan Chand National Stadium, Delhi - DPCC",11,November,179.83
+"Major Dhyan Chand National Stadium, Delhi - DPCC",12,December,185.81
+"Mandir Marg, Delhi - DPCC",1,January,169.97
+"Mandir Marg, Delhi - DPCC",2,February,92.62
+"Mandir Marg, Delhi - DPCC",3,March,61.93
+"Mandir Marg, Delhi - DPCC",4,April,57.15
+"Mandir Marg, Delhi - DPCC",5,May,55.31
+"Mandir Marg, Delhi - DPCC",6,June,47.36
+"Mandir Marg, Delhi - DPCC",7,July,31.42
+"Mandir Marg, Delhi - DPCC",8,August,33.18
+"Mandir Marg, Delhi - DPCC",9,September,36.66
+"Mandir Marg, Delhi - DPCC",10,October,101.50
+"Mandir Marg, Delhi - DPCC",11,November,181.95
+"Mandir Marg, Delhi - DPCC",12,December,162.29
+"Mundka, Delhi - DPCC",1,January,199.35
+"Mundka, Delhi - DPCC",2,February,130.49
+"Mundka, Delhi - DPCC",3,March,98.54
+"Mundka, Delhi - DPCC",4,April,98.56
+"Mundka, Delhi - DPCC",5,May,75.26
+"Mundka, Delhi - DPCC",6,June,48.05
+"Mundka, Delhi - DPCC",7,July,25.91
+"Mundka, Delhi - DPCC",8,August,30.00
+"Mundka, Delhi - DPCC",9,September,32.58
+"Mundka, Delhi - DPCC",10,October,116.64
+"Mundka, Delhi - DPCC",11,November,263.67
+"Mundka, Delhi - DPCC",12,December,258.18
+"Najafgarh, Delhi - DPCC",1,January,125.43
+"Najafgarh, Delhi - DPCC",2,February,80.15
+"Najafgarh, Delhi - DPCC",3,March,64.22
+"Najafgarh, Delhi - DPCC",4,April,67.51
+"Najafgarh, Delhi - DPCC",5,May,63.32
+"Najafgarh, Delhi - DPCC",6,June,48.80
+"Najafgarh, Delhi - DPCC",7,July,29.68
+"Najafgarh, Delhi - DPCC",8,August,23.00
+"Najafgarh, Delhi - DPCC",9,September,24.65
+"Najafgarh, Delhi - DPCC",10,October,84.15
+"Najafgarh, Delhi - DPCC",11,November,181.06
+"Najafgarh, Delhi - DPCC",12,December,157.28
+"Narela, Delhi - DPCC",1,January,171.09
+"Narela, Delhi - DPCC",2,February,107.91
+"Narela, Delhi - DPCC",3,March,87.06
+"Narela, Delhi - DPCC",4,April,100.93
+"Narela, Delhi - DPCC",5,May,78.09
+"Narela, Delhi - DPCC",6,June,57.05
+"Narela, Delhi - DPCC",7,July,30.55
+"Narela, Delhi - DPCC",8,August,30.73
+"Narela, Delhi - DPCC",9,September,38.21
+"Narela, Delhi - DPCC",10,October,113.77
+"Narela, Delhi - DPCC",11,November,262.94
+"Narela, Delhi - DPCC",12,December,232.39
+"Nehru Nagar, Delhi - DPCC",1,January,203.63
+"Nehru Nagar, Delhi - DPCC",2,February,116.74
+"Nehru Nagar, Delhi - DPCC",3,March,72.68
+"Nehru Nagar, Delhi - DPCC",4,April,75.50
+"Nehru Nagar, Delhi - DPCC",5,May,64.28
+"Nehru Nagar, Delhi - DPCC",6,June,46.14
+"Nehru Nagar, Delhi - DPCC",7,July,29.74
+"Nehru Nagar, Delhi - DPCC",8,August,34.05
+"Nehru Nagar, Delhi - DPCC",9,September,35.08
+"Nehru Nagar, Delhi - DPCC",10,October,119.32
+"Nehru Nagar, Delhi - DPCC",11,November,251.08
+"Nehru Nagar, Delhi - DPCC",12,December,267.24
+"North Campus, DU, Delhi - IITM",1,January,157.28
+"North Campus, DU, Delhi - IITM",2,February,89.06
+"North Campus, DU, Delhi - IITM",3,March,64.56
+"North Campus, DU, Delhi - IITM",4,April,73.88
+"North Campus, DU, Delhi - IITM",5,May,69.56
+"North Campus, DU, Delhi - IITM",6,June,46.31
+"North Campus, DU, Delhi - IITM",7,July,30.39
+"North Campus, DU, Delhi - IITM",8,August,34.88
+"North Campus, DU, Delhi - IITM",9,September,32.94
+"North Campus, DU, Delhi - IITM",10,October,103.14
+"North Campus, DU, Delhi - IITM",11,November,220.82
+"North Campus, DU, Delhi - IITM",12,December,207.17
+"NSIT Dwarka, Delhi - CPCB",1,January,97.24
+"NSIT Dwarka, Delhi - CPCB",2,February,93.51
+"NSIT Dwarka, Delhi - CPCB",3,March,54.74
+"NSIT Dwarka, Delhi - CPCB",4,April,70.51
+"NSIT Dwarka, Delhi - CPCB",5,May,85.61
+"NSIT Dwarka, Delhi - CPCB",6,June,62.86
+"NSIT Dwarka, Delhi - CPCB",7,July,36.89
+"NSIT Dwarka, Delhi - CPCB",8,August,31.17
+"NSIT Dwarka, Delhi - CPCB",9,September,22.34
+"NSIT Dwarka, Delhi - CPCB",10,October,68.07
+"NSIT Dwarka, Delhi - CPCB",11,November,119.96
+"NSIT Dwarka, Delhi - CPCB",12,December,142.05
+"Okhla Phase-2, Delhi - DPCC",1,January,186.22
+"Okhla Phase-2, Delhi - DPCC",2,February,99.84
+"Okhla Phase-2, Delhi - DPCC",3,March,68.92
+"Okhla Phase-2, Delhi - DPCC",4,April,71.86
+"Okhla Phase-2, Delhi - DPCC",5,May,59.31
+"Okhla Phase-2, Delhi - DPCC",6,June,42.87
+"Okhla Phase-2, Delhi - DPCC",7,July,23.39
+"Okhla Phase-2, Delhi - DPCC",8,August,27.35
+"Okhla Phase-2, Delhi - DPCC",9,September,28.42
+"Okhla Phase-2, Delhi - DPCC",10,October,104.66
+"Okhla Phase-2, Delhi - DPCC",11,November,212.35
+"Okhla Phase-2, Delhi - DPCC",12,December,225.32
+"Patparganj, Delhi - DPCC",1,January,193.93
+"Patparganj, Delhi - DPCC",2,February,101.21
+"Patparganj, Delhi - DPCC",3,March,63.02
+"Patparganj, Delhi - DPCC",4,April,70.58
+"Patparganj, Delhi - DPCC",5,May,67.85
+"Patparganj, Delhi - DPCC",6,June,42.79
+"Patparganj, Delhi - DPCC",7,July,26.04
+"Patparganj, Delhi - DPCC",8,August,31.75
+"Patparganj, Delhi - DPCC",9,September,35.18
+"Patparganj, Delhi - DPCC",10,October,113.90
+"Patparganj, Delhi - DPCC",11,November,229.75
+"Patparganj, Delhi - DPCC",12,December,235.01
+"Punjabi Bagh, Delhi - DPCC",1,January,188.01
+"Punjabi Bagh, Delhi - DPCC",2,February,113.37
+"Punjabi Bagh, Delhi - DPCC",3,March,78.65
+"Punjabi Bagh, Delhi - DPCC",4,April,82.90
+"Punjabi Bagh, Delhi - DPCC",5,May,69.65
+"Punjabi Bagh, Delhi - DPCC",6,June,48.33
+"Punjabi Bagh, Delhi - DPCC",7,July,28.81
+"Punjabi Bagh, Delhi - DPCC",8,August,32.97
+"Punjabi Bagh, Delhi - DPCC",9,September,33.51
+"Punjabi Bagh, Delhi - DPCC",10,October,121.35
+"Punjabi Bagh, Delhi - DPCC",11,November,247.34
+"Punjabi Bagh, Delhi - DPCC",12,December,239.37
+"Pusa, Delhi - DPCC",1,January,154.46
+"Pusa, Delhi - DPCC",2,February,91.33
+"Pusa, Delhi - DPCC",3,March,56.62
+"Pusa, Delhi - DPCC",4,April,56.16
+"Pusa, Delhi - DPCC",5,May,52.83
+"Pusa, Delhi - DPCC",6,June,41.61
+"Pusa, Delhi - DPCC",7,July,24.40
+"Pusa, Delhi - DPCC",8,August,27.18
+"Pusa, Delhi - DPCC",9,September,30.94
+"Pusa, Delhi - DPCC",10,October,107.85
+"Pusa, Delhi - DPCC",11,November,206.99
+"Pusa, Delhi - DPCC",12,December,209.28
+"Pusa, Delhi - IITM",1,January,137.53
+"Pusa, Delhi - IITM",2,February,83.00
+"Pusa, Delhi - IITM",3,March,55.56
+"Pusa, Delhi - IITM",4,April,66.77
+"Pusa, Delhi - IITM",5,May,58.50
+"Pusa, Delhi - IITM",6,June,37.98
+"Pusa, Delhi - IITM",7,July,25.56
+"Pusa, Delhi - IITM",8,August,26.12
+"Pusa, Delhi - IITM",9,September,29.55
+"Pusa, Delhi - IITM",10,October,101.70
+"Pusa, Delhi - IITM",11,November,195.90
+"Pusa, Delhi - IITM",12,December,186.26
+"R K Puram, Delhi - DPCC",1,January,182.39
+"R K Puram, Delhi - DPCC",2,February,108.05
+"R K Puram, Delhi - DPCC",3,March,75.54
+"R K Puram, Delhi - DPCC",4,April,83.32
+"R K Puram, Delhi - DPCC",5,May,70.56
+"R K Puram, Delhi - DPCC",6,June,50.51
+"R K Puram, Delhi - DPCC",7,July,39.60
+"R K Puram, Delhi - DPCC",8,August,41.50
+"R K Puram, Delhi - DPCC",9,September,40.78
+"R K Puram, Delhi - DPCC",10,October,120.39
+"R K Puram, Delhi - DPCC",11,November,235.98
+"R K Puram, Delhi - DPCC",12,December,248.71
+"Rohini, Delhi - DPCC",1,January,200.72
+"Rohini, Delhi - DPCC",2,February,119.81
+"Rohini, Delhi - DPCC",3,March,86.94
+"Rohini, Delhi - DPCC",4,April,89.51
+"Rohini, Delhi - DPCC",5,May,67.21
+"Rohini, Delhi - DPCC",6,June,51.18
+"Rohini, Delhi - DPCC",7,July,31.73
+"Rohini, Delhi - DPCC",8,August,32.97
+"Rohini, Delhi - DPCC",9,September,34.69
+"Rohini, Delhi - DPCC",10,October,123.70
+"Rohini, Delhi - DPCC",11,November,280.21
+"Rohini, Delhi - DPCC",12,December,269.27
+"Shadipur, Delhi - CPCB",1,January,139.68
+"Shadipur, Delhi - CPCB",2,February,80.56
+"Shadipur, Delhi - CPCB",3,March,78.22
+"Shadipur, Delhi - CPCB",4,April,119.44
+"Shadipur, Delhi - CPCB",5,May,78.09
+"Shadipur, Delhi - CPCB",6,June,64.47
+"Shadipur, Delhi - CPCB",7,July,43.93
+"Shadipur, Delhi - CPCB",8,August,51.68
+"Shadipur, Delhi - CPCB",9,September,56.38
+"Shadipur, Delhi - CPCB",10,October,91.12
+"Shadipur, Delhi - CPCB",11,November,138.31
+"Shadipur, Delhi - CPCB",12,December,165.26
+"Sirifort, Delhi - CPCB",1,January,188.53
+"Sirifort, Delhi - CPCB",2,February,110.11
+"Sirifort, Delhi - CPCB",3,March,78.71
+"Sirifort, Delhi - CPCB",4,April,84.70
+"Sirifort, Delhi - CPCB",5,May,78.47
+"Sirifort, Delhi - CPCB",6,June,54.41
+"Sirifort, Delhi - CPCB",7,July,34.22
+"Sirifort, Delhi - CPCB",8,August,30.14
+"Sirifort, Delhi - CPCB",9,September,29.24
+"Sirifort, Delhi - CPCB",10,October,102.70
+"Sirifort, Delhi - CPCB",11,November,214.29
+"Sirifort, Delhi - CPCB",12,December,228.20
+"Sonia Vihar, Delhi - DPCC",1,January,136.65
+"Sonia Vihar, Delhi - DPCC",2,February,76.45
+"Sonia Vihar, Delhi - DPCC",3,March,54.21
+"Sonia Vihar, Delhi - DPCC",4,April,58.19
+"Sonia Vihar, Delhi - DPCC",5,May,63.67
+"Sonia Vihar, Delhi - DPCC",6,June,63.46
+"Sonia Vihar, Delhi - DPCC",7,July,35.81
+"Sonia Vihar, Delhi - DPCC",8,August,41.51
+"Sonia Vihar, Delhi - DPCC",9,September,34.93
+"Sonia Vihar, Delhi - DPCC",10,October,111.38
+"Sonia Vihar, Delhi - DPCC",11,November,240.37
+"Sonia Vihar, Delhi - DPCC",12,December,233.83
+"Sri Aurobindo Marg, Delhi - DPCC",1,January,115.35
+"Sri Aurobindo Marg, Delhi - DPCC",2,February,82.01
+"Sri Aurobindo Marg, Delhi - DPCC",3,March,49.45
+"Sri Aurobindo Marg, Delhi - DPCC",4,April,63.74
+"Sri Aurobindo Marg, Delhi - DPCC",5,May,62.86
+"Sri Aurobindo Marg, Delhi - DPCC",6,June,43.05
+"Sri Aurobindo Marg, Delhi - DPCC",7,July,22.61
+"Sri Aurobindo Marg, Delhi - DPCC",8,August,20.02
+"Sri Aurobindo Marg, Delhi - DPCC",9,September,26.29
+"Sri Aurobindo Marg, Delhi - DPCC",10,October,68.55
+"Sri Aurobindo Marg, Delhi - DPCC",11,November,171.98
+"Sri Aurobindo Marg, Delhi - DPCC",12,December,172.51
+"Vivek Vihar, Delhi - DPCC",1,January,217.21
+"Vivek Vihar, Delhi - DPCC",2,February,123.62
+"Vivek Vihar, Delhi - DPCC",3,March,75.81
+"Vivek Vihar, Delhi - DPCC",4,April,72.15
+"Vivek Vihar, Delhi - DPCC",5,May,66.01
+"Vivek Vihar, Delhi - DPCC",6,June,45.48
+"Vivek Vihar, Delhi - DPCC",7,July,28.87
+"Vivek Vihar, Delhi - DPCC",8,August,29.40
+"Vivek Vihar, Delhi - DPCC",9,September,35.74
+"Vivek Vihar, Delhi - DPCC",10,October,133.66
+"Vivek Vihar, Delhi - DPCC",11,November,269.57
+"Vivek Vihar, Delhi - DPCC",12,December,261.27
+"Wazirpur, Delhi - DPCC",1,January,221.92
+"Wazirpur, Delhi - DPCC",2,February,122.70
+"Wazirpur, Delhi - DPCC",3,March,89.16
+"Wazirpur, Delhi - DPCC",4,April,92.29
+"Wazirpur, Delhi - DPCC",5,May,82.10
+"Wazirpur, Delhi - DPCC",6,June,62.48
+"Wazirpur, Delhi - DPCC",7,July,39.50
+"Wazirpur, Delhi - DPCC",8,August,47.18
+"Wazirpur, Delhi - DPCC",9,September,43.29
+"Wazirpur, Delhi - DPCC",10,October,141.00
+"Wazirpur, Delhi - DPCC",11,November,283.77
+"Wazirpur, Delhi - DPCC",12,December,266.67

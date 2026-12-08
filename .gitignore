@@ -1,0 +1,21 @@
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# VS Code local settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Large intermediate datasets (kept locally)
+data/processed/station_hourly_long.csv
+data/processed/station_hourly_long_mysql.csv
